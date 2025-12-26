@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>O Fantástico Mundo Mágico das Cores | 60 Desenhos para Colorir</title>
+    <meta name="description" content="A coleção definitiva com 60 desenhos mágicos para imprimir e colorir! Tire as crianças das telas e desperte a criatividade com lápis de cor. Acesso imediato. Baixe agora!">
+    <meta name="keywords" content="desenhos para colorir, desenhos para imprimir, pintura infantil, lápis de cor, atividades para crianças, coordenação motora">
+    <meta name="author" content="Mundo Mágico das Cores">
+    <meta property="og:title" content="O Fantástico Mundo Mágico das Cores - Desenhos para Colorir">
+    <meta property="og:description" content="60 Desenhos incríveis para imprimir e colorir por apenas R$ 14,90.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts: Fredoka One (Titles) and Poppins (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Config for Colors and Animations -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        magicPurple: '#4A00E0',
+                        magicViolet: '#8E2DE2',
+                        neonPink: '#FF00FF',
+                        energyTurquoise: '#00F5FF',
+                        joyYellow: '#FFD700',
+                        creativeOrange: '#FF6B00',
+                        darkBg: '#1a0b2e'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        magic: ['Fredoka', 'cursive'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 3s infinite',
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-gentle': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Efeitos Personalizados */
+        body {
+            overflow-x: hidden;
+        }
+
+        .text-shadow-glow {
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5), 0 0 20px rgba(255, 0, 255, 0.3);
+        }
+
+        .bg-magic-gradient {
+            background: linear-gradient(135deg, #4A00E0 0%, #8E2DE2 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        .btn-glow {
+            box-shadow: 0 0 15px #FF00FF, 0 0 30px rgba(255, 0, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #FF00FF, 0 0 50px rgba(255, 0, 255, 0.6);
+        }
+
+        /* Particles Background */
+        .stars-bg {
+            background-color: #4A00E0;
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+        }
+
+        /* Shape divider */
+        .custom-shape-divider-bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+
+        .custom-shape-divider-bottom svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 60px;
+        }
+
+        .custom-shape-divider-bottom .shape-fill {
+            fill: #FFFFFF;
+        }
+
+        /* Mockup de folha de papel */
+        .paper-mockup {
+            background: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .paper-mockup:hover {
+            transform: scale(1.05) rotate(2deg);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-magicPurple/90 backdrop-blur-md border-b border-white/10 shadow-lg py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="palette" class="text-joyYellow w-8 h-8 animate-bounce-gentle"></i>
+                <span class="font-magic text-xl md:text-2xl text-white font-bold tracking-wide">Mundo Mágico</span>
+            </div>
+            <a href="#oferta" class="bg-joyYellow hover:bg-yellow-400 text-magicPurple font-bold py-2 px-6 rounded-full shadow-lg transition transform hover:scale-105 hidden md:block">
+                Baixar Agora
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex items-center justify-center bg-magic-gradient stars-bg overflow-hidden pt-20 pb-32">
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-16 h-16 bg-neonPink rounded-full blur-xl opacity-60 animate-float"></div>
+        <div class="absolute bottom-40 right-10 w-24 h-24 bg-energyTurquoise rounded-full blur-xl opacity-60 animate-float-delayed"></div>
+        
+        <div class="container mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            
+            <!-- Hero Text -->
+            <div class="text-center md:text-left text-white">
+                <span class="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 text-joyYellow font-bold text-sm mb-4 animate-pulse">
+                    ✨ Oferta Especial: Pack Digital
+                </span>
+                <h1 class="font-magic text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-shadow-glow">
+                    Bem-vindo ao Fantástico <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-joyYellow via-neonPink to-energyTurquoise">Mundo Mágico</span> das Cores!
+                </h1>
+                <p class="text-lg md:text-xl text-gray-100 mb-8 font-light leading-relaxed">
+                    A coleção exclusiva com <strong class="text-joyYellow">60 desenhos incríveis</strong> para imprimir e colorir com <strong>lápis de cor</strong>. Tire seu filho das telas e desperte a 
+                    <strong class="text-energyTurquoise">criatividade</strong> e 
+                    <strong class="text-neonPink">concentração</strong> hoje mesmo!
+                </p>
+                
+                <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#oferta" class="bg-neonPink hover:bg-fuchsia-600 text-white font-bold text-lg py-4 px-8 rounded-full btn-glow flex items-center justify-center gap-2">
+                        Quero Baixar os Desenhos!
+                        <i data-lucide="download" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <p class="mt-4 text-sm text-gray-300 flex items-center justify-center md:justify-start gap-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-green-400"></i> Compra Segura | Acesso Imediato (PDF)
+                </p>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="relative animate-float">
+                <div class="absolute inset-0 bg-gradient-to-r from-neonPink to-magicPurple rounded-3xl blur-2xl opacity-40 transform rotate-6"></div>
+                <img src="https://cdn.pixabay.com/photo/2025/02/27/17/44/boy-9435683_1280.jpg" 
+                     alt="Criança colorindo com lápis de cor" 
+                     class="relative rounded-3xl shadow-2xl border-4 border-white/20 transform -rotate-2 hover:rotate-0 transition duration-500 object-cover w-full h-[500px]">
+            </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="custom-shape-divider-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- PROBLEM SECTION -->
+    <section class="py-20 bg-white relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-creativeOrange font-bold tracking-widest uppercase text-sm">Atenção, Pais</span>
+                <h2 class="font-magic text-4xl md:text-5xl font-bold text-magicPurple mt-2 mb-6">
+                    Seu filho passa horas no celular? 📱
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Muitos pais veem os filhos desinteressados em atividades manuais, trancados em telas. A solução é oferecer algo divertido e visualmente estimulante.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 shadow-lg hover:shadow-xl transition text-center group hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-red-200 transition">
+                        <i data-lucide="smartphone-off" class="w-8 h-8 text-red-500"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Vício em Telas</h3>
+                    <p class="text-gray-600">Troque o brilho da tela pelo brilho das cores no papel.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 shadow-lg hover:shadow-xl transition text-center group hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-200 transition">
+                        <i data-lucide="pencil" class="w-8 h-8 text-orange-500"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Coordenação Motora</h3>
+                    <p class="text-gray-600">O ato de segurar o lápis e preencher formas fortalece a mãozinha.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 shadow-lg hover:shadow-xl transition text-center group hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-200 transition">
+                        <i data-lucide="brain-circuit" class="w-8 h-8 text-blue-500"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Falta de Foco</h3>
+                    <p class="text-gray-600">Pintar é uma meditação ativa que acalma e melhora a concentração.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENT SHOWCASE (Replacing "Modules") -->
+    <section class="py-20 bg-magicPurple relative overflow-hidden text-white">
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="font-magic text-4xl text-center font-bold mb-4">O que vem na coleção? 📦</h2>
+            <p class="text-center text-gray-200 mb-12">Você recebe um arquivo PDF de alta qualidade com 3 categorias incríveis:</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/20 hover:bg-white/20 transition hover:-translate-y-2">
+                    <div class="w-12 h-12 bg-joyYellow rounded-full flex items-center justify-center mb-4 text-magicPurple shadow-lg">
+                        <i data-lucide="cat" class="w-6 h-6"></i> 
+                    </div>
+                    <h3 class="font-bold text-xl text-white mb-2">Animais Fantásticos</h3>
+                    <p class="text-sm text-gray-200">Bichinhos fofos e criaturas mágicas para testar combinações de cores.</p>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/20 hover:bg-white/20 transition hover:-translate-y-2">
+                    <div class="w-12 h-12 bg-energyTurquoise rounded-full flex items-center justify-center mb-4 text-magicPurple shadow-lg">
+                        <i data-lucide="rocket" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-white mb-2">Aventuras Espaciais</h3>
+                    <p class="text-sm text-gray-200">Foguetes, astronautas e planetas para colorir o universo.</p>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/20 hover:bg-white/20 transition hover:-translate-y-2">
+                    <div class="w-12 h-12 bg-neonPink rounded-full flex items-center justify-center mb-4 text-white shadow-lg">
+                        <i data-lucide="flower" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-white mb-2">Natureza Encantada</h3>
+                    <p class="text-sm text-gray-200">Flores e cenários detalhados para treinar o preenchimento sem borrar.</p>
+                </div>
+            </div>
+
+            <!-- GALLERY SECTION (NOVA) -->
+            <div class="bg-white/5 rounded-3xl p-8 border border-white/10">
+                <h3 class="font-magic text-3xl text-center font-bold mb-8">👀 Dê uma espiadinha nos desenhos!</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- Placeholder de Desenho 1 -->
+                    <div class="paper-mockup rounded-lg aspect-[3/4] flex items-center justify-center">
+                        <img src="https://i.supaimg.com/fda2c1d4-c027-4189-960b-d786829b7363.jpg" alt="Exemplo de desenho do pack" class="w-full h-full object-cover p-2">
+                        <!-- DICA: Substitua o src acima pela sua imagem: ex: src="imagens/desenho1.jpg" -->
+                    </div>
+                    
+                    <!-- Placeholder de Desenho 2 -->
+                    <div class="paper-mockup rounded-lg aspect-[3/4] flex items-center justify-center">
+                        <img src="https://i.supaimg.com/7bfdf1a8-c29a-4b69-bfab-341b93d264d0.jpg" alt="Exemplo de desenho do pack" class="w-full h-full object-cover p-2">
+                    </div>
+
+                    <!-- Placeholder de Desenho 3 -->
+                    <div class="paper-mockup rounded-lg aspect-[3/4] flex items-center justify-center">
+                        <img src="https://i.supaimg.com/5599bfb5-6b0e-463c-8347-115d1e5836a8.jpg" alt="Exemplo de desenho do pack" class="w-full h-full object-cover p-2">
+                    </div>
+
+                    <!-- Placeholder de Desenho 4 -->
+                    <div class="paper-mockup rounded-lg aspect-[3/4] flex items-center justify-center">
+                        <img src="https://i.supaimg.com/1dc14761-25f0-4cab-8e05-8a2e17914e2d.png" alt="Exemplo de desenho do pack" class="w-full h-full object-cover p-2">
+                    </div>
+                </div>
+                <p class="text-center mt-6 text-sm text-gray-300 italic">* Imagens ilustrativas da qualidade do traço.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="font-magic text-4xl text-center font-bold text-gray-800 mb-4">O que os pais estão dizendo 💬</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Famílias reais que descobriram a magia do lápis de cor.</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-md">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Meu filho João não largava o tablet. Imprimi os desenhos e comprei uma caixa de lápis nova. Ele passou a tarde toda pintando!"</p>
+                    <p class="font-bold text-gray-800 text-sm">- Mariana Souza</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-md">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Ótimo custo-benefício. Os desenhos têm traços grossos, o que ajuda muito quem está começando a aprender a colorir."</p>
+                    <p class="font-bold text-gray-800 text-sm">- Ricardo Alves</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-md">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-joyYellow fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"A Sofia amou! O bônus com dicas de como misturar as cores do lápis foi excelente para ela."</p>
+                    <p class="font-bold text-gray-800 text-sm">- Carla Mendes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFER SECTION -->
+    <section id="oferta" class="py-24 bg-gradient-to-b from-gray-100 to-white relative">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-magic text-4xl md:text-5xl font-bold text-magicPurple mb-4">Comece a colorir agora!</h2>
+                    <p class="text-xl text-gray-600">Promoção de Lançamento</p>
+                </div>
+
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border-4 border-magicPurple/20 relative">
+                    <!-- Ribbon -->
+                    <div class="absolute top-0 right-0 bg-neonPink text-white text-xs font-bold px-12 py-2 transform rotate-45 translate-x-12 translate-y-6 shadow-lg">
+                        SUPER OFERTA
+                    </div>
+
+                    <div class="grid md:grid-cols-2">
+                        <!-- Left Side: Features -->
+                        <div class="p-10 bg-gray-50 flex flex-col justify-center">
+                            <h3 class="font-bold text-2xl text-gray-800 mb-6">O que você recebe:</h3>
+                            <ul class="space-y-4 mb-8">
+                                <li class="flex items-center gap-3 text-gray-700">
+                                    <i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i> <strong>60 Desenhos</strong> Exclusivos (PDF)
+                                </li>
+                                <li class="flex items-center gap-3 text-gray-700">
+                                    <i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i> Arquivo pronto para imprimir (A4)
+                                </li>
+                                <li class="flex items-center gap-3 text-gray-700">
+                                    <i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i> Acesso Vitalício
+                                </li>
+                                <li class="flex items-center gap-3 text-gray-700 font-bold text-magicPurple">
+                                    <i data-lucide="gift" class="text-neonPink w-5 h-5"></i> Bônus: Guia "Segredos do Lápis"
+                                </li>
+                                <li class="text-xs text-gray-500 ml-8 italic">
+                                    (Aprenda técnicas simples de degradê e misturas)
+                                </li>
+                            </ul>
+                            <p class="text-sm text-gray-500">Valor original: <span class="line-through">R$ 67,00</span></p>
+                        </div>
+
+                        <!-- Right Side: Price & Button -->
+                        <div class="p-10 flex flex-col justify-center items-center bg-magicPurple text-white text-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br from-magicPurple to-magicViolet"></div>
+                            <div class="relative z-10">
+                                <p class="text-gray-300 text-lg mb-2">Por apenas:</p>
+                                <div class="flex items-baseline justify-center gap-1 mb-2">
+                                    <span class="text-5xl font-bold text-joyYellow">R$ 14,90</span>
+                                </div>
+                                <p class="text-sm text-gray-300 mb-8">Pagamento único</p>
+
+                                <!-- Troque o # pelo seu link da Hotmart -->
+<a href="https://pay.hotmart.com/S96756404R?checkoutMode=10" class="block w-full text-center bg-joyYellow text-magicPurple font-bold text-xl py-4 px-6 rounded-full hover:bg-yellow-400 hover:scale-105 transition shadow-lg animate-pulse-fast mb-4">
+    SIM! QUERO BAIXAR AGORA
+</a>
+
+                                
+                                <div id="timer" class="text-sm font-mono bg-white/10 py-2 px-4 rounded inline-block text-joyYellow">
+                                    Oferta expira em: <span id="countdown">00:15:00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guarantee -->
+                <div class="mt-12 text-center">
+                    <div class="inline-flex items-center justify-center p-3 bg-green-100 rounded-full mb-4">
+                        <i data-lucide="shield-check" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="font-bold text-xl text-gray-800">Garantia Incondicional de 7 Dias</h3>
+                    <p class="text-gray-600 max-w-md mx-auto mt-2">Se você não gostar dos desenhos, devolvemos 100% do seu dinheiro. Sem perguntas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-20 bg-magic-gradient stars-bg text-center text-white relative">
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="font-magic text-4xl md:text-5xl font-bold mb-6">Pronto para colorir?</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Por menos de um lanche, garanta horas de diversão criativa.</p>
+            
+            <a href="https://pay.hotmart.com/S96756404R?checkoutMode=10" class="inline-block bg-neonPink hover:bg-fuchsia-600 text-white font-bold text-2xl py-5 px-12 rounded-full btn-glow transition transform hover:-translate-y-2">
+    Baixar Coleção Completa 🚀
+</a>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg text-gray-400 py-12 text-sm">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-8 mb-8">
+            <div class="col-span-2">
+                <span class="font-magic text-2xl text-white block mb-4">Mundo Mágico das Cores</span>
+                <p>Coleção exclusiva de desenhos para imprimir e desenvolver a imaginação.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Links Úteis</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-joyYellow transition">Contato</a></li>
+                    <li><a href="#" class="hover:text-joyYellow transition">Política de Privacidade</a></li>
+                    <li><a href="#" class="hover:text-joyYellow transition">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Segurança</h4>
+                <div class="flex gap-2">
+                    <div class="bg-gray-700 px-2 py-1 rounded flex items-center justify-center text-xs text-white">SSL Seguro</div>
+                </div>
+                <p class="mt-4 text-xs">Pagamento processado por Hotmart.</p>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 border-t border-gray-800 pt-8 text-center">
+            <p>&copy; 2025 O Fantástico Mundo Mágico das Cores. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Simple Countdown Timer
+        function startTimer(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = "00:" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+
+        window.onload = function () {
+            var fifteenMinutes = 60 * 15,
+                display = document.querySelector('#countdown');
+            startTimer(fifteenMinutes, display);
+        };
+    </script>
+</body>
+</html>
